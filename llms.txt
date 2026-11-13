@@ -29,7 +29,7 @@ Receipt auto-fill: Pro scans automatically; free users request a scan using thei
 - [Loops and To Do](https://loopsplit.app/support/loops/)
 - [Balances and repayments](https://loopsplit.app/support/balances/)
 - [Receipts and estimates](https://loopsplit.app/support/receipts/)
-- [Web app and AI assistants](https://loopsplit.app/support/web-and-ai/): Use LoopSplit in a browser; connect Claude or ChatGPT to look up Books and record entries after preview and confirmation; choose Books and read-only or read-and-write access; revoke access.
+- [Web app and AI assistants](https://loopsplit.app/support/web-and-ai/): Use LoopSplit in a browser; connect Claude or ChatGPT to look up Books and record entries with a preview first; choose Books and read-only or read-and-write access; revoke access.
 - [Privacy and diagnostics](https://loopsplit.app/support/privacy-and-diagnostics/)
 - [Privacy Policy](https://loopsplit.app/privacy/)
 - [Terms of Use](https://loopsplit.app/terms/)

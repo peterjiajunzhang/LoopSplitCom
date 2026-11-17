@@ -37,7 +37,7 @@ The editable sharing card is `assets/social-card.svg`; the website serves its 12
 
 ## Policy publication
 
-Privacy and Terms retain their October 30, 2026 effective dates. The November 5 Android launch refresh updates only the factual availability statements for the already-released privacy controls on both platforms. Preserve the existing data, regional defaults, deletion and access-cutover disclosures when revising these pages.
+Privacy and Terms carry a November 17, 2026 effective date for the web app and AI assistant (MCP) disclosures. The November 5 Android launch refresh updated only the factual availability statements for the already-released privacy controls on both platforms. Preserve the existing data, regional defaults, deletion and access-cutover disclosures when revising these pages.
 
 ## Android launch update
 

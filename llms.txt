@@ -1,6 +1,6 @@
 # LoopSplit
 
-> Official website and user documentation for LoopSplit, a shared expense app for iPhone, iPad and Android. Updated November 12, 2026. Available on the App Store and Google Play.
+> Official website and user documentation for LoopSplit, a shared expense app for iPhone, iPad and Android. Updated November 17, 2026. Available on the App Store and Google Play.
 
 LoopSplit records shared expenses, recurring bills and repayments. It does not transfer money or connect to a bank. Users choose equal, shares, percentage or exact-amount splits. Receipt scanning suggests an amount, merchant and date when available; users review suggestions before saving.
 
@@ -29,9 +29,9 @@ Receipt auto-fill: Pro scans automatically; free users request a scan using thei
 - [Loops and To Do](https://loopsplit.app/support/loops/)
 - [Balances and repayments](https://loopsplit.app/support/balances/)
 - [Receipts and estimates](https://loopsplit.app/support/receipts/)
-- [Web app and AI assistants](https://loopsplit.app/support/web-and-ai/): Use LoopSplit in a browser; connect Claude or ChatGPT to look up Books and record entries with a preview first; choose Books and read-only or read-and-write access; revoke access.
+- [Web app and AI assistants](https://loopsplit.app/support/web-and-ai/): Use LoopSplit in a browser; connect Claude or ChatGPT to look up Books and record or change entries with a preview first; choose Books and read-only or read-and-write access; revoke access.
 - [Privacy and diagnostics](https://loopsplit.app/support/privacy-and-diagnostics/)
-- [Privacy Policy](https://loopsplit.app/privacy/)
+- [Privacy Policy](https://loopsplit.app/privacy/): Includes the web app and AI assistant connections.
 - [Terms of Use](https://loopsplit.app/terms/)
 
 ## Languages

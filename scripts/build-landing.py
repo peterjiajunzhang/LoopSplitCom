@@ -250,15 +250,25 @@ ET.register_namespace('xhtml',xhtml)
 site = ET.Element('{'+ns+'}urlset')
 families = ['', 'support/', 'guides/'] + ['guides/'+slug+'/' for slug in SLUGS]
 routes = {path(locale,suffix):suffix for locale in COPY for suffix in families}
-updated = {path(locale,suffix) for locale in COPY for suffix in ['', 'guides/']}
-updated |= {path(locale,'guides/'+slug+'/') for locale in COPY for slug in SLUGS if locale != 'en' or slug in SEARCH_GUIDES}
+last_modified = {'/guides/split-rent-and-utilities/': '2026-11-11'}
+last_modified.update({path(locale, suffix): '2026-11-12' for locale in COPY for suffix in ['', 'guides/']})
+last_modified.update({
+    path(locale, 'guides/' + slug + '/'): '2026-11-12'
+    for locale in COPY for slug in SLUGS if locale != 'en' or slug in SEARCH_GUIDES
+})
+last_modified.update({
+    '/privacy/': '2026-11-17',
+    '/terms/': '2026-11-17',
+    '/support/web-and-ai/': '2026-11-18',
+})
+last_modified.update({path(locale, 'support/'): '2026-11-18' for locale in COPY if locale != 'en'})
 for file in sorted(ROOT.rglob('index.html')):
     if '.git' in file.parts:
         continue
     uri = '/' + str(file.relative_to(ROOT)).removesuffix('index.html')
     node = ET.SubElement(site,'{'+ns+'}url')
     ET.SubElement(node,'{'+ns+'}loc').text = BASE + uri
-    ET.SubElement(node,'{'+ns+'}lastmod').text = '2026-11-12' if uri in updated else '2026-11-11' if uri == '/guides/split-rent-and-utilities/' else DAY
+    ET.SubElement(node,'{'+ns+'}lastmod').text = last_modified.get(uri, DAY)
     if uri in routes:
         suffix = routes[uri]
         for locale,c in COPY.items():

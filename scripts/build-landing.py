@@ -45,11 +45,11 @@ for locale, media in MEDIA.items():
             media_paths.append(video[key])
 assert len(media_paths) == len(set(media_paths)), 'Languages must not silently reuse another language’s media.'
 SLUGS = ['split-rent-and-utilities', 'shared-expenses-for-couples', 'recurring-shared-bills', 'split-bills-with-pending-tips', 'scan-receipts-split-expenses']
-HELP = ['getting-started', 'expenses', 'loops', 'balances', 'receipts', 'pro', 'account', 'search-and-calculations', 'privacy-and-diagnostics']
+HELP = ['getting-started', 'expenses', 'loops', 'balances', 'receipts', 'pro', 'account', 'search-and-calculations', 'privacy-and-diagnostics', 'web-and-ai']
 DAY = '2026-11-05'
 assert len(COPY) == 7
 assert all(set(c) == set(COPY['en']) for c in COPY.values()), 'Each locale must supply its own copy.'
-assert all(len(c['pillars']) == len(c['guideCards']) == 3 and len(c['helpTopics']) == 9 for c in COPY.values())
+assert all(len(c['pillars']) == len(c['guideCards']) == 3 and len(c['helpTopics']) == len(HELP) for c in COPY.values())
 
 def e(value):
     return escape(str(value), quote=True)

@@ -119,7 +119,8 @@
       "Free features & Pro",
       "Account, sync & troubleshooting",
       "Search & calculations",
-      "Privacy & Diagnostics"
+      "Privacy & Diagnostics",
+      "Web app & AI assistants"
     ]
   },
   "zh-hans": {
@@ -242,7 +243,8 @@
       "免费功能与 Pro",
       "账号、同步与问题排查",
       "搜索与计算",
-      "隐私与诊断"
+      "隐私与诊断",
+      "网页版与 AI 助手"
     ]
   },
   "zh-hant": {
@@ -365,7 +367,8 @@
       "免費功能與 Pro",
       "帳號、同步與疑難排解",
       "搜尋與計算",
-      "隱私與診斷"
+      "隱私與診斷",
+      "網頁版與 AI 助理"
     ]
   },
   "fr": {
@@ -488,7 +491,8 @@
       "Fonctions gratuites et Pro",
       "Compte, synchronisation et dépannage",
       "Recherche et calculs",
-      "Confidentialité et diagnostics"
+      "Confidentialité et diagnostics",
+      "Application web et assistants IA"
     ]
   },
   "es": {
@@ -611,7 +615,8 @@
       "Funciones gratuitas y Pro",
       "Cuenta, sincronización y solución de problemas",
       "Búsqueda y cálculos",
-      "Privacidad y diagnósticos"
+      "Privacidad y diagnósticos",
+      "Aplicación web y asistentes de IA"
     ]
   },
   "it": {
@@ -734,7 +739,8 @@
       "Funzioni gratuite e Pro",
       "Account, sincronizzazione e risoluzione dei problemi",
       "Ricerca e calcoli",
-      "Privacy e diagnostica"
+      "Privacy e diagnostica",
+      "App web e assistenti IA"
     ]
   },
   "ja": {
@@ -857,7 +863,8 @@
       "無料機能と Pro",
       "アカウント・同期・トラブル解決",
       "検索と計算",
-      "プライバシーと診断"
+      "プライバシーと診断",
+      "Web アプリと AI アシスタント"
     ]
   }
 }

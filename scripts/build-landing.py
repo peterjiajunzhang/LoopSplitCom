@@ -173,6 +173,15 @@ def render_guide(locale, index):
     html += f'<div class="article-layout"><aside><nav class="article-toc" aria-label="{e(card["title"])}">'
     html += ''.join(f'<a href="#step-{i+1}">{e(section["title"])}</a>' for i,section in enumerate(g['sections']))
     html += '</nav></aside><div class="policy-content guide-content">'
+    if SLUGS[index] == 'split-bills-with-pending-tips' and locale in ('en', 'zh-hans'):
+        if locale == 'en':
+            film_locale, track_lang, label = 'en-us', 'en-US', 'English (US)'
+            title = 'What Do I Owe You for Dinner, Tip Included?'
+        else:
+            film_locale, track_lang, label = 'zh-hans', 'zh-Hans', '简体中文'
+            title = '聚餐小费还没入账，该转朋友多少钱？'
+        asset = f'/assets/video/guides/pending-tips/{film_locale}'
+        html += f'<h2 id="video-demo">{e(title)}</h2><figure class="product-film"><video aria-labelledby="video-demo" controls playsinline preload="none" width="1920" height="1080" style="aspect-ratio:16/9" poster="{asset}/cover.jpg"><source src="{asset}/film.mp4" type="video/mp4"><track kind="captions" src="{asset}/captions.vtt" srclang="{track_lang}" label="{e(label)}" default></video></figure>'
     for i,section in enumerate(g['sections']):
         html += f'<h2 id="step-{i+1}">{e(section["title"])}</h2>'
         if 'list' in section:

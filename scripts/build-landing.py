@@ -303,6 +303,14 @@ for file in [*ROOT.glob('support/**/index.html'), *ROOT.glob('guides/*/index.htm
         text = re.sub(re.escape(start) + r'.*?' + re.escape(end) + '\n?', '', text, flags=re.S)
         marker = '<a href="#main">Back to top'
         text = text.replace(marker, f'{start}\n{web_court_films()}\n{end}\n{marker}', 1)
+    if suffix == 'guides/split-rent-and-utilities/':
+        film = LOCALIZED_GUIDE_VIDEOS['split-rent-and-utilities']['en']
+        anchor = film['anchor']
+        start, end = '<!-- deposit-refund-film -->', '<!-- /deposit-refund-film -->'
+        text = re.sub(re.escape(start) + r'.*?' + re.escape(end), '', text, flags=re.S)
+        heading = text.index('<h2', text.index('<main'))
+        section = f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}'
+        text = text[:heading] + start + section + end + text[heading:]
     file.write_text(text)
 
 # Sitemap alternate annotations only point at actual translated counterparts.

@@ -1,0 +1,16 @@
+{
+  "en": {
+    "title": "What Do I Owe You for the Court? Split It in Your Browser | LoopSplit",
+    "language": "en-US",
+    "captionLabel": "English (US)",
+    "asset": "/assets/video/guides/web-court/en-us",
+    "webAction": "Open the LoopSplit web app"
+  },
+  "zh-hans": {
+    "title": "昨天的球场费，我还欠你多少？用 LoopSplit 网页版分账",
+    "language": "zh-Hans",
+    "captionLabel": "简体中文",
+    "asset": "/assets/video/guides/web-court/zh-hans",
+    "webAction": "打开 LoopSplit 网页版"
+  }
+}

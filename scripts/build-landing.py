@@ -15,6 +15,7 @@ GUIDE_COPY = json.loads((ROOT / 'content/guides.json').read_text())
 SEARCH_COPY = json.loads((ROOT / 'content/search-guides.json').read_text())
 SEARCH_GUIDES = SEARCH_COPY['guides']
 GUIDE_FILMS = json.loads((ROOT / 'content/guide-films.json').read_text())
+WEB_COURT_FILMS = json.loads((ROOT / 'content/web-court-films.json').read_text())
 assert set(SEARCH_COPY['bylines']) == set(COPY)
 for slug, guide in SEARCH_GUIDES.items():
     assert set(guide['locales']) == set(COPY), f'{slug} needs all seven languages.'
@@ -175,6 +176,18 @@ def ai_guide_films():
                         f'{guide_video(film, anchor)}{badges}</section>')
     return '\n'.join(sections)
 
+def web_court_films():
+    sections = []
+    for locale, film in WEB_COURT_FILMS.items():
+        anchor = 'web-court-demo-' + film['language'].lower()
+        badges = store_badges(locale, 'guides', 'web_court_demo')
+        sections.append(
+            f'<section lang="{e(film["language"])}"><h2 id="{anchor}">{e(film["title"])}</h2>'
+            f'{guide_video(film, anchor)}<p><a class="button" href="https://app.loopsplit.app/">'
+            f'{e(film["webAction"])} ↗</a></p>{badges}</section>'
+        )
+    return '\n'.join(sections)
+
 def render_guide(locale, index):
     c = COPY[locale]
     source = SEARCH_GUIDES.get(SLUGS[index])
@@ -281,6 +294,10 @@ for file in [*ROOT.glob('support/**/index.html'), *ROOT.glob('guides/*/index.htm
         text = re.sub(re.escape(start) + r'.*?' + re.escape(end) + '\n?', '', text, flags=re.S)
         marker = '<h2 id="data">'
         text = text.replace(marker, f'{start}\n{ai_guide_films()}\n{end}\n{marker}', 1)
+        start, end = '<!-- web-court-films -->', '<!-- /web-court-films -->'
+        text = re.sub(re.escape(start) + r'.*?' + re.escape(end) + '\n?', '', text, flags=re.S)
+        marker = '<a href="#main">Back to top'
+        text = text.replace(marker, f'{start}\n{web_court_films()}\n{end}\n{marker}', 1)
     file.write_text(text)
 
 # Sitemap alternate annotations only point at actual translated counterparts.

@@ -14,6 +14,7 @@ COPY = json.loads((ROOT / 'content/landing.json').read_text())
 GUIDE_COPY = json.loads((ROOT / 'content/guides.json').read_text())
 SEARCH_COPY = json.loads((ROOT / 'content/search-guides.json').read_text())
 SEARCH_GUIDES = SEARCH_COPY['guides']
+GUIDE_FILMS = json.loads((ROOT / 'content/guide-films.json').read_text())
 assert set(SEARCH_COPY['bylines']) == set(COPY)
 for slug, guide in SEARCH_GUIDES.items():
     assert set(guide['locales']) == set(COPY), f'{slug} needs all seven languages.'
@@ -69,9 +70,9 @@ def stores(kind='home', placement='hero', locale='en'):
     google = 'https://play.google.com/store/apps/details?' + urlencode({'id':'com.loop.loopsplit', **attribution, 'referrer':urlencode(attribution)})
     return apple, google
 
-def store_badges(locale, kind='home', placement='hero'):
+def store_badges(locale, kind='home', placement='hero', links=None):
     c = COPY[locale]
-    ios, android = stores(kind, placement, locale)
+    ios, android = links or stores(kind, placement, locale)
     suffix = '' if locale == 'en' else '-' + locale
     hero_class = ' hero-store-badges' if placement == 'hero' else ''
     return f'<div class="download-actions store-badges{hero_class}"><a class="store-badge-link" href="{e(ios)}" data-store="ios" data-placement="{placement}"><img src="/assets/store-badges/app-store{suffix}.svg" alt="{e(c["ios"])}" width="120" height="40"></a><a class="store-badge-link" href="{e(android)}" data-store="android" data-placement="{placement}"><img src="/assets/store-badges/google-play{suffix}.svg" alt="{e(c["android"])}" width="239" height="71"></a></div>'
@@ -157,6 +158,23 @@ def render_guide_index(locale):
     c = COPY[locale]
     return head(locale,c['guideLabel'].title(),c['guidesIntro'],'guides/') + header(locale,'guides/') + f'<main class="help-home" id="main"><a class="back-link" href="{path(locale)}">← {e(c["home"])}</a><p class="eyebrow">{e(c["guideLabel"])}</p><h1>{e(c["guidesTitle"])}</h1><p class="help-lead">{e(c["guidesIntro"])}</p><p class="guide-version">{e(SEARCH_COPY["bylines"][locale])}</p>{guide_cards(locale)}<section class="quick-start"><div><h2>{e(c["readyTitle"])}</h2><p>{e(c["readyText"])}</p>{store_badges(locale,"guides","guide_index")}</div></section></main>' + footer(locale)
 
+def guide_video(film, anchor):
+    asset = e(film['asset'])
+    return (f'<figure class="product-film"><video aria-labelledby="{e(anchor)}" controls playsinline '
+            f'preload="none" width="1920" height="1080" style="aspect-ratio:16/9" poster="{asset}/cover.jpg">'
+            f'<source src="{asset}/film.mp4" type="video/mp4"><track kind="captions" src="{asset}/captions.vtt" '
+            f'srclang="{e(film["language"])}" label="{e(film["captionLabel"])}" default></video></figure>')
+
+def ai_guide_films():
+    sections = []
+    for locale, films in GUIDE_FILMS.items():
+        film = films['ai-ride']
+        anchor = f'video-demo-{locale}'
+        badges = store_badges(locale, 'guides', 'ai_demo', (film['appleURL'], film['googleURL']))
+        sections.append(f'<section lang="{e(film["language"])}"><h3 id="{anchor}">{e(film["title"])}</h3>'
+                        f'{guide_video(film, anchor)}{badges}</section>')
+    return '\n'.join(sections)
+
 def render_guide(locale, index):
     c = COPY[locale]
     source = SEARCH_GUIDES.get(SLUGS[index])
@@ -182,6 +200,9 @@ def render_guide(locale, index):
             title = '聚餐小费还没入账，该转朋友多少钱？'
         asset = f'/assets/video/guides/pending-tips/{film_locale}'
         html += f'<h2 id="video-demo">{e(title)}</h2><figure class="product-film"><video aria-labelledby="video-demo" controls playsinline preload="none" width="1920" height="1080" style="aspect-ratio:16/9" poster="{asset}/cover.jpg"><source src="{asset}/film.mp4" type="video/mp4"><track kind="captions" src="{asset}/captions.vtt" srclang="{track_lang}" label="{e(label)}" default></video></figure>'
+    if SLUGS[index] == 'split-bills-with-pending-tips' and locale in GUIDE_FILMS:
+        film = GUIDE_FILMS[locale]['pending-tips']
+        html += f'<h2 id="video-demo">{e(film["title"])}</h2>{guide_video(film, "video-demo")}'
     for i,section in enumerate(g['sections']):
         html += f'<h2 id="step-{i+1}">{e(section["title"])}</h2>'
         if 'list' in section:
@@ -254,7 +275,13 @@ for file in [*ROOT.glob('support/**/index.html'), *ROOT.glob('guides/*/index.htm
         if old.startswith('https://play.google.com/store/apps/details?id=com.loop.loopsplit'):
             return opening.replace(old,e(android))
         return opening
-    file.write_text(re.sub(r'<a\b[^>]*>',campaign_anchor,text))
+    text = re.sub(r'<a\b[^>]*>',campaign_anchor,text)
+    if suffix == 'support/web-and-ai/':
+        start, end = '<!-- localized-ai-films -->', '<!-- /localized-ai-films -->'
+        text = re.sub(re.escape(start) + r'.*?' + re.escape(end) + '\n?', '', text, flags=re.S)
+        marker = '<h2 id="data">'
+        text = text.replace(marker, f'{start}\n{ai_guide_films()}\n{end}\n{marker}', 1)
+    file.write_text(text)
 
 # Sitemap alternate annotations only point at actual translated counterparts.
 ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'

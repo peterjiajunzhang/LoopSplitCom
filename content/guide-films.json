@@ -1,0 +1,92 @@
+{
+  "zh-hant": {
+    "pending-tips": {
+      "title": "四個人吃飯，小費還沒入帳，要給朋友多少？",
+      "language": "zh-TW",
+      "captionLabel": "繁體中文（台灣）",
+      "asset": "/assets/video/guides/pending-tips/zh-hant",
+      "appleURL": "https://apps.apple.com/tw/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=zh_TW&gl=TW"
+    },
+    "ai-ride": {
+      "title": "三人搭車花了 84 美元，在 AI 對話裡怎麼分帳？",
+      "language": "zh-TW",
+      "captionLabel": "繁體中文（台灣）",
+      "asset": "/assets/video/guides/ai-ride/zh-hant",
+      "appleURL": "https://apps.apple.com/tw/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=zh_TW&gl=TW"
+    }
+  },
+  "es": {
+    "pending-tips": {
+      "title": "Cena entre cuatro: ¿cuánto te debo con la propina?",
+      "language": "es-ES",
+      "captionLabel": "Español (España)",
+      "asset": "/assets/video/guides/pending-tips/es",
+      "appleURL": "https://apps.apple.com/es/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=es_ES&gl=ES"
+    },
+    "ai-ride": {
+      "title": "Un taxi de 84 dólares entre tres: repártelo en tu chat con IA",
+      "language": "es-ES",
+      "captionLabel": "Español (España)",
+      "asset": "/assets/video/guides/ai-ride/es",
+      "appleURL": "https://apps.apple.com/es/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=es_ES&gl=ES"
+    }
+  },
+  "fr": {
+    "pending-tips": {
+      "title": "Un dîner à quatre, pourboire compris : je te dois combien ?",
+      "language": "fr-FR",
+      "captionLabel": "Français (France)",
+      "asset": "/assets/video/guides/pending-tips/fr",
+      "appleURL": "https://apps.apple.com/fr/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=fr_FR&gl=FR"
+    },
+    "ai-ride": {
+      "title": "84 dollars de taxi à trois : fais les comptes dans ton chat IA",
+      "language": "fr-FR",
+      "captionLabel": "Français (France)",
+      "asset": "/assets/video/guides/ai-ride/fr",
+      "appleURL": "https://apps.apple.com/fr/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=fr_FR&gl=FR"
+    }
+  },
+  "ja": {
+    "pending-tips": {
+      "title": "4人で食事、チップ込みでいくら返せばいい？",
+      "language": "ja-JP",
+      "captionLabel": "日本語",
+      "asset": "/assets/video/guides/pending-tips/ja",
+      "appleURL": "https://apps.apple.com/jp/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=ja_JP&gl=JP"
+    },
+    "ai-ride": {
+      "title": "84ドルのタクシー代を3人で割り勘。AIチャットで記録する方法",
+      "language": "ja-JP",
+      "captionLabel": "日本語",
+      "asset": "/assets/video/guides/ai-ride/ja",
+      "appleURL": "https://apps.apple.com/jp/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=ja_JP&gl=JP"
+    }
+  },
+  "it": {
+    "pending-tips": {
+      "title": "Cena in quattro, mancia inclusa: quanto ti devo?",
+      "language": "it-IT",
+      "captionLabel": "Italiano",
+      "asset": "/assets/video/guides/pending-tips/it",
+      "appleURL": "https://apps.apple.com/it/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=it_IT&gl=IT"
+    },
+    "ai-ride": {
+      "title": "84 dollari di taxi in tre: dividi la spesa nella chat con l’IA",
+      "language": "it-IT",
+      "captionLabel": "Italiano",
+      "asset": "/assets/video/guides/ai-ride/it",
+      "appleURL": "https://apps.apple.com/it/app/id6817176363",
+      "googleURL": "https://play.google.com/store/apps/details?id=com.loop.loopsplit&hl=it_IT&gl=IT"
+    }
+  }
+}

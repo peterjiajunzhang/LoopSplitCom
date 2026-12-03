@@ -1,0 +1,69 @@
+{
+  "scan-receipts-split-expenses": {
+    "zh-hant": {
+      "title": "三個室友買菜，拍一張收據就能分帳？｜LoopSplit",
+      "language": "zh-Hant",
+      "captionLabel": "繁體中文（台灣）",
+      "asset": "/assets/video/guides/scan/zh-hant",
+      "anchor": "video-demo"
+    },
+    "es": {
+      "title": "¿Quién se queda con el recibo? Escanea y reparte la compra con LoopSplit",
+      "language": "es-ES",
+      "captionLabel": "Español",
+      "asset": "/assets/video/guides/scan/es",
+      "anchor": "video-demo"
+    },
+    "fr": {
+      "title": "Les courses à trois : scanne le ticket et partage la note avec LoopSplit",
+      "language": "fr-FR",
+      "captionLabel": "Français",
+      "asset": "/assets/video/guides/scan/fr",
+      "anchor": "video-demo"
+    },
+    "ja": {
+      "title": "三人分の買い出し、レシートを撮って割り勘に｜LoopSplit",
+      "language": "ja-JP",
+      "captionLabel": "日本語",
+      "asset": "/assets/video/guides/scan/ja",
+      "anchor": "video-demo"
+    },
+    "it": {
+      "title": "La spesa in tre? Scansiona lo scontrino e dividi il conto con LoopSplit",
+      "language": "it-IT",
+      "captionLabel": "Italiano",
+      "asset": "/assets/video/guides/scan/it",
+      "anchor": "video-demo"
+    },
+    "zh-hans": {
+      "title": "小票拍一下，账就分好了？｜LoopSplit",
+      "language": "zh-Hans",
+      "captionLabel": "简体中文",
+      "asset": "/assets/video/guides/scan/zh-hans",
+      "anchor": "video-demo"
+    },
+    "en": {
+      "title": "Scan a Receipt, Split It Three Ways | LoopSplit",
+      "language": "en-US",
+      "captionLabel": "English (US)",
+      "asset": "/assets/video/guides/scan/en",
+      "anchor": "video-demo"
+    }
+  },
+  "split-rent-and-utilities": {
+    "zh-hans": {
+      "title": "民宿押金只退到一张卡，三个人怎么分？｜LoopSplit",
+      "language": "zh-Hans",
+      "captionLabel": "简体中文",
+      "asset": "/assets/video/guides/refund/zh-hans",
+      "anchor": "deposit-refund"
+    },
+    "en": {
+      "title": "One Rental Deposit, Three Friends. Who Gets the Refund? | LoopSplit",
+      "language": "en-US",
+      "captionLabel": "English (US)",
+      "asset": "/assets/video/guides/refund/en",
+      "anchor": "deposit-refund"
+    }
+  }
+}

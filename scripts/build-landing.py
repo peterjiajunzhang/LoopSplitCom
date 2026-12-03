@@ -15,6 +15,7 @@ GUIDE_COPY = json.loads((ROOT / 'content/guides.json').read_text())
 SEARCH_COPY = json.loads((ROOT / 'content/search-guides.json').read_text())
 SEARCH_GUIDES = SEARCH_COPY['guides']
 GUIDE_FILMS = json.loads((ROOT / 'content/guide-films.json').read_text())
+LOCALIZED_GUIDE_VIDEOS = json.loads((ROOT / 'content/localized-guide-videos.json').read_text())
 WEB_COURT_FILMS = json.loads((ROOT / 'content/web-court-films.json').read_text())
 assert set(SEARCH_COPY['bylines']) == set(COPY)
 for slug, guide in SEARCH_GUIDES.items():
@@ -216,6 +217,10 @@ def render_guide(locale, index):
     if SLUGS[index] == 'split-bills-with-pending-tips' and locale in GUIDE_FILMS:
         film = GUIDE_FILMS[locale]['pending-tips']
         html += f'<h2 id="video-demo">{e(film["title"])}</h2>{guide_video(film, "video-demo")}'
+    film = LOCALIZED_GUIDE_VIDEOS.get(SLUGS[index], {}).get(locale)
+    if film:
+        anchor = film['anchor']
+        html += f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}'
     for i,section in enumerate(g['sections']):
         html += f'<h2 id="step-{i+1}">{e(section["title"])}</h2>'
         if 'list' in section:

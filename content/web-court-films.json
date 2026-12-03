@@ -12,5 +12,40 @@
     "captionLabel": "简体中文",
     "asset": "/assets/video/guides/web-court/zh-hans",
     "webAction": "打开 LoopSplit 网页版"
+  },
+  "zh-hant": {
+    "title": "昨天的場地費，我要給你多少？用 LoopSplit 網頁版分帳",
+    "language": "zh-Hant",
+    "captionLabel": "繁體中文（台灣）",
+    "asset": "/assets/video/guides/web-court/zh-hant",
+    "webAction": "開啟 LoopSplit 網頁版"
+  },
+  "es": {
+    "title": "¿Cuánto te debo por la pista? Reparte el gasto con LoopSplit en la web",
+    "language": "es-ES",
+    "captionLabel": "Español",
+    "asset": "/assets/video/guides/web-court/es",
+    "webAction": "Abrir LoopSplit en la web"
+  },
+  "fr": {
+    "title": "Je te dois combien pour le court ? Partager la dépense sur le web avec LoopSplit",
+    "language": "fr-FR",
+    "captionLabel": "Français",
+    "asset": "/assets/video/guides/web-court/fr",
+    "webAction": "Ouvrir LoopSplit sur le web"
+  },
+  "ja": {
+    "title": "昨日のコート代、いくら払えばいい？ LoopSplit のウェブ版で割り勘",
+    "language": "ja-JP",
+    "captionLabel": "日本語",
+    "asset": "/assets/video/guides/web-court/ja",
+    "webAction": "LoopSplit のウェブ版を開く"
+  },
+  "it": {
+    "title": "Quanto ti devo per il campo? Dividi la spesa sul web con LoopSplit",
+    "language": "it-IT",
+    "captionLabel": "Italiano",
+    "asset": "/assets/video/guides/web-court/it",
+    "webAction": "Apri LoopSplit sul web"
   }
 }

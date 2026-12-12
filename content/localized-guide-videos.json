@@ -237,6 +237,13 @@
         "captionLabel": "繁體中文（台灣）",
         "asset": "/assets/video/guides/band-income/zh-hant",
         "anchor": "band-income"
+      },
+      {
+        "title": "合送一把吉他，一定要平分嗎？｜爸的第一堂吉他課 · LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/gift-guitar/zh-hant",
+        "anchor": "gift-guitar"
       }
     ],
     "fr": [
@@ -260,6 +267,13 @@
         "captionLabel": "Français",
         "asset": "/assets/video/guides/band-income/fr",
         "anchor": "band-income"
+      },
+      {
+        "title": "Une guitare pour papa, à deux. On doit forcément faire moitié-moitié ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/gift-guitar/fr",
+        "anchor": "gift-guitar"
       }
     ],
     "it": [
@@ -340,6 +354,13 @@
         "captionLabel": "English (US)",
         "asset": "/assets/video/guides/band-income/en",
         "anchor": "band-income"
+      },
+      {
+        "title": "Dad’s guitar is from both of us. Do we have to split it 50/50? | LoopSplit",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/gift-guitar/en",
+        "anchor": "gift-guitar"
       }
     ],
     "es": [

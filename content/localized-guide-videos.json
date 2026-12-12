@@ -130,13 +130,22 @@
       "asset": "/assets/video/guides/water/ja",
       "anchor": "water-bill"
     },
-    "zh-hans": {
-      "title": "这期水费谁记的？用 LoopSplit 和室友分每月账单",
-      "language": "zh-Hans",
-      "captionLabel": "简体中文",
-      "asset": "/assets/video/guides/water/zh-hans",
-      "anchor": "water-bill"
-    },
+    "zh-hans": [
+      {
+        "title": "这期水费谁记的？用 LoopSplit 和室友分每月账单",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/water/zh-hans",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "领养来福，狗粮和保险每人每月留多少？｜LoopSplit",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/pet-budget/zh-hans",
+        "anchor": "pet-budget"
+      }
+    ],
     "en": {
       "title": "Who Logged the Water Bill? Split Monthly Bills With Roommates in LoopSplit",
       "language": "en-US",

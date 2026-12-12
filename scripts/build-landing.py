@@ -160,10 +160,12 @@ def render_guide_index(locale):
     c = COPY[locale]
     return head(locale,c['guideLabel'].title(),c['guidesIntro'],'guides/') + header(locale,'guides/') + f'<main class="help-home" id="main"><a class="back-link" href="{path(locale)}">← {e(c["home"])}</a><p class="eyebrow">{e(c["guideLabel"])}</p><h1>{e(c["guidesTitle"])}</h1><p class="help-lead">{e(c["guidesIntro"])}</p><p class="guide-version">{e(SEARCH_COPY["bylines"][locale])}</p>{guide_cards(locale)}{localized_guide_film("guides-index", locale)}<section class="quick-start"><div><h2>{e(c["readyTitle"])}</h2><p>{e(c["readyText"])}</p>{store_badges(locale,"guides","guide_index")}</div></section></main>' + footer(locale)
 
-def guide_video(film, anchor):
-    asset = e(film['asset'])
+def guide_video(film, anchor, *, portrait=False):
+    asset = e(film['asset']) + ('/portrait' if portrait else '')
+    dimensions = ('width="1080" height="1920" style="aspect-ratio:9/16;max-width:390px;margin-inline:auto"'
+                  if portrait else 'width="1920" height="1080" style="aspect-ratio:16/9"')
     return (f'<figure class="product-film"><video aria-labelledby="{e(anchor)}" controls playsinline '
-            f'preload="none" width="1920" height="1080" style="aspect-ratio:16/9" poster="{asset}/cover.jpg">'
+            f'preload="none" {dimensions} poster="{asset}/cover.jpg">'
             f'<source src="{asset}/film.mp4" type="video/mp4"><track kind="captions" src="{asset}/captions.vtt" '
             f'srclang="{e(film["language"])}" label="{e(film["captionLabel"])}" default></video></figure>')
 
@@ -174,7 +176,14 @@ def localized_guide_film(page, locale):
     sections = []
     for film in films:
         anchor = film['anchor']
-        sections.append(f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}')
+        sections.append(f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>')
+        if film.get('summary'):
+            sections.append(f'<p>{e(film["summary"])}</p>')
+        sections.append(guide_video(film, anchor))
+        if film.get('portraitLabel'):
+            portrait_anchor = f'{anchor}-portrait'
+            sections.append(f'<details class="film-summary"><summary id="{e(portrait_anchor)}">{e(film["portraitLabel"])}</summary>'
+                            f'{guide_video(film, portrait_anchor, portrait=True)}</details>')
     return ''.join(sections)
 
 def ai_guide_films():

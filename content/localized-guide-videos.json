@@ -188,6 +188,15 @@
         "captionLabel": "简体中文",
         "asset": "/assets/video/guides/band-income/zh-hans",
         "anchor": "band-income"
+      },
+      {
+        "title": "那张拍糊的，给我吧｜LoopSplit 照相馆故事",
+        "summary": "搬家的车费，小周明明给过了，账本里怎么还欠小林 120 元？两个人收拾照相馆的最后一个下午，还要决定一张合照带去哪儿。",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/last-studio-photo/zh-hans",
+        "anchor": "last-studio-photo",
+        "portraitLabel": "观看竖屏版（59 秒）"
       }
     ],
     "en": {

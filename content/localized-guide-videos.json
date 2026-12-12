@@ -125,13 +125,22 @@
       "asset": "/assets/video/guides/water/es",
       "anchor": "water-bill"
     },
-    "it": {
-      "title": "Chi ha segnato la bolletta dell’acqua? | LoopSplit",
-      "language": "it-IT",
-      "captionLabel": "Italiano",
-      "asset": "/assets/video/guides/water/it",
-      "anchor": "water-bill"
-    },
+    "it": [
+      {
+        "title": "Chi ha segnato la bolletta dell’acqua? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/water/it",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "Adottare un cane in due. Quanto mettiamo da parte ogni mese? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/pet-budget/it",
+        "anchor": "pet-budget"
+      }
+    ],
     "ja": {
       "title": "水道代、誰が記録した？ | LoopSplit",
       "language": "ja-JP",
@@ -171,13 +180,22 @@
         "anchor": "pet-budget"
       }
     ],
-    "fr": {
-      "title": "Qui a noté la facture d’eau ? | LoopSplit",
-      "language": "fr-FR",
-      "captionLabel": "Français",
-      "asset": "/assets/video/guides/water/fr",
-      "anchor": "water-bill"
-    }
+    "fr": [
+      {
+        "title": "Qui a noté la facture d’eau ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/water/fr",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "Adopter un chien à deux, combien mettre de côté chaque mois ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/pet-budget/fr",
+        "anchor": "pet-budget"
+      }
+    ]
   },
   "guides-index": {
     "zh-hant": [

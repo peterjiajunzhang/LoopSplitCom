@@ -102,13 +102,22 @@
     }
   },
   "recurring-shared-bills": {
-    "zh-hant": {
-      "title": "這期水費，誰記的？ | LoopSplit",
-      "language": "zh-Hant",
-      "captionLabel": "繁體中文（台灣）",
-      "asset": "/assets/video/guides/water/zh-hant",
-      "anchor": "water-bill"
-    },
+    "zh-hant": [
+      {
+        "title": "這期水費，誰記的？ | LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/water/zh-hant",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "領養來福，飼料和保險每人每月要留多少？ | LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/pet-budget/zh-hant",
+        "anchor": "pet-budget"
+      }
+    ],
     "es": {
       "title": "¿Quién apuntó la factura del agua? | LoopSplit",
       "language": "es-ES",
@@ -146,13 +155,22 @@
         "anchor": "pet-budget"
       }
     ],
-    "en": {
-      "title": "Who Logged the Water Bill? Split Monthly Bills With Roommates in LoopSplit",
-      "language": "en-US",
-      "captionLabel": "English (US)",
-      "asset": "/assets/video/guides/water/en",
-      "anchor": "water-bill"
-    },
+    "en": [
+      {
+        "title": "Who Logged the Water Bill? Split Monthly Bills With Roommates in LoopSplit",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/water/en",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "Adopting a dog together? How much should we each set aside? | LoopSplit",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/pet-budget/en",
+        "anchor": "pet-budget"
+      }
+    ],
     "fr": {
       "title": "Qui a noté la facture d’eau ? | LoopSplit",
       "language": "fr-FR",

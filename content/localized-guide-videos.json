@@ -199,13 +199,24 @@
         "portraitLabel": "观看竖屏版（59 秒）"
       }
     ],
-    "en": {
-      "title": "Splitting a Trip When Only Two Friends Took the Cable Car | LoopSplit",
-      "language": "en-US",
-      "captionLabel": "English (US)",
-      "asset": "/assets/video/guides/cable/en",
-      "anchor": "cable-car"
-    },
+    "en": [
+      {
+        "title": "Splitting a Trip When Only Two Friends Took the Cable Car | LoopSplit",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/cable/en",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "Who Keeps the Photo After a Breakup?",
+        "summary": "Zhou already paid Lin her half of the moving van. Why does their shared ledger still say she owes him 120 yuan? As they pack up their photo studio, they find one last thing to split.",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/last-studio-photo/en",
+        "anchor": "last-studio-photo",
+        "portraitLabel": "Watch the vertical version (59 seconds)"
+      }
+    ],
     "es": {
       "title": "Si yo no subí, ¿también pago el teleférico? | LoopSplit",
       "language": "es-ES",

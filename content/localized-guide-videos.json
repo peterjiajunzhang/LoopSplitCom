@@ -308,6 +308,13 @@
         "asset": "/assets/video/guides/last-studio-photo/zh-hans",
         "anchor": "last-studio-photo",
         "portraitLabel": "观看竖屏版（59 秒）"
+      },
+      {
+        "title": "合送一把吉他，一定要平摊吗？｜爸的第一堂吉他课 · LoopSplit",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/gift-guitar/zh-hans",
+        "anchor": "gift-guitar"
       }
     ],
     "en": [

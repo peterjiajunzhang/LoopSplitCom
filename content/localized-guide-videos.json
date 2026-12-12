@@ -297,6 +297,13 @@
         "captionLabel": "Italiano",
         "asset": "/assets/video/guides/band-income/it",
         "anchor": "band-income"
+      },
+      {
+        "title": "Una chitarra per papà. Dobbiamo per forza fare a metà? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/gift-guitar/it",
+        "anchor": "gift-guitar"
       }
     ],
     "zh-hans": [
@@ -384,6 +391,13 @@
         "captionLabel": "Español",
         "asset": "/assets/video/guides/band-income/es",
         "anchor": "band-income"
+      },
+      {
+        "title": "Una guitarra para papá, ¿tenemos que pagarla a medias? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/gift-guitar/es",
+        "anchor": "gift-guitar"
       }
     ],
     "ja": [
@@ -407,6 +421,13 @@
         "captionLabel": "日本語",
         "asset": "/assets/video/guides/band-income/ja",
         "anchor": "band-income"
+      },
+      {
+        "title": "父の退職祝いに二人でギター。代金は半分ずつじゃなきゃダメ？｜LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/gift-guitar/ja",
+        "anchor": "gift-guitar"
       }
     ]
   }

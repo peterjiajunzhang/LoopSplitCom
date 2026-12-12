@@ -118,13 +118,22 @@
         "anchor": "pet-budget"
       }
     ],
-    "es": {
-      "title": "¿Quién apuntó la factura del agua? | LoopSplit",
-      "language": "es-ES",
-      "captionLabel": "Español",
-      "asset": "/assets/video/guides/water/es",
-      "anchor": "water-bill"
-    },
+    "es": [
+      {
+        "title": "¿Quién apuntó la factura del agua? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/water/es",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "¿Cuánto ahorramos cada uno al mes para el pienso y el seguro del perro? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/pet-budget/es",
+        "anchor": "pet-budget"
+      }
+    ],
     "it": [
       {
         "title": "Chi ha segnato la bolletta dell’acqua? | LoopSplit",
@@ -141,13 +150,22 @@
         "anchor": "pet-budget"
       }
     ],
-    "ja": {
-      "title": "水道代、誰が記録した？ | LoopSplit",
-      "language": "ja-JP",
-      "captionLabel": "日本語",
-      "asset": "/assets/video/guides/water/ja",
-      "anchor": "water-bill"
-    },
+    "ja": [
+      {
+        "title": "水道代、誰が記録した？ | LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/water/ja",
+        "anchor": "water-bill"
+      },
+      {
+        "title": "犬を迎える前に。ごはんと保険、毎月いくらずつ貯める？ | LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/pet-budget/ja",
+        "anchor": "pet-budget"
+      }
+    ],
     "zh-hans": [
       {
         "title": "这期水费谁记的？用 LoopSplit 和室友分每月账单",

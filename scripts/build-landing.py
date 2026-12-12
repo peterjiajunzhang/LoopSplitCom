@@ -7,6 +7,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from check_store_badges import validate_home_badges
+from portrait_films import add_portrait_cuts
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://loopsplit.app'
@@ -266,7 +267,7 @@ def render_help_index(locale):
 def write(suffix, content):
     dest = ROOT / suffix.strip('/') / 'index.html'
     dest.parent.mkdir(parents=True,exist_ok=True)
-    dest.write_text(content+'\n')
+    dest.write_text(add_portrait_cuts(content, guide_video)+'\n')
 
 for locale in COPY:
     home = render_home(locale)
@@ -327,7 +328,7 @@ for file in [*ROOT.glob('support/**/index.html'), *ROOT.glob('guides/*/index.htm
         heading = text.index('<h2', text.index('<main'))
         section = f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}'
         text = text[:heading] + start + section + end + text[heading:]
-    file.write_text(text)
+    file.write_text(add_portrait_cuts(text, guide_video))
 
 # Sitemap alternate annotations only point at actual translated counterparts.
 ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'

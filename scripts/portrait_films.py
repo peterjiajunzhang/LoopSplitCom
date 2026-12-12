@@ -28,4 +28,9 @@ def add_portrait_cuts(html, renderer):
         return (player+'<!-- portrait cut --><details class="film-summary">'
                 +f'<summary id="{escape(anchor)}" lang="{escape(film["language"])}">{escape(LABELS[locale])}</summary>'
                 +renderer(film, anchor, portrait=True)+'</details><!-- /portrait cut -->')
-    return FILM.sub(add, html)
+    html = FILM.sub(add, html)
+    script = '<script src="/assets/portrait-video.js" defer></script>'
+    html = html.replace(script, '')
+    if '/portrait/film.mp4' in html:
+        html = html.replace('</body>', script+'</body>')
+    return html

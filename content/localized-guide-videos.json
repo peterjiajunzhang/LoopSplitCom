@@ -167,6 +167,13 @@
         "captionLabel": "繁體中文（台灣）",
         "asset": "/assets/video/guides/last-studio-photo/zh-hant",
         "anchor": "last-studio-photo"
+      },
+      {
+        "title": "第一次商演，說好平分，貝斯手怎麼多拿 300？ | LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/band-income/zh-hant",
+        "anchor": "band-income"
       }
     ],
     "fr": [
@@ -183,6 +190,13 @@
         "captionLabel": "Français",
         "asset": "/assets/video/guides/last-studio-photo/fr",
         "anchor": "last-studio-photo"
+      },
+      {
+        "title": "Premier concert. Pourquoi le bassiste touche 300 de plus ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/band-income/fr",
+        "anchor": "band-income"
       }
     ],
     "it": [
@@ -199,6 +213,13 @@
         "captionLabel": "Italiano",
         "asset": "/assets/video/guides/last-studio-photo/it",
         "anchor": "last-studio-photo"
+      },
+      {
+        "title": "Primo concerto. Perché il bassista prende 300 in più? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/band-income/it",
+        "anchor": "band-income"
       }
     ],
     "zh-hans": [
@@ -242,6 +263,13 @@
         "asset": "/assets/video/guides/last-studio-photo/en",
         "anchor": "last-studio-photo",
         "portraitLabel": "Watch the vertical version (59 seconds)"
+      },
+      {
+        "title": "Our first paid gig. Why does the bassist get 300 more? | LoopSplit",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/band-income/en",
+        "anchor": "band-income"
       }
     ],
     "es": [
@@ -258,6 +286,13 @@
         "captionLabel": "Español",
         "asset": "/assets/video/guides/last-studio-photo/es",
         "anchor": "last-studio-photo"
+      },
+      {
+        "title": "Primer concierto. ¿Por qué el bajista se lleva 300 más? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/band-income/es",
+        "anchor": "band-income"
       }
     ],
     "ja": [
@@ -274,6 +309,13 @@
         "captionLabel": "日本語",
         "asset": "/assets/video/guides/last-studio-photo/ja",
         "anchor": "last-studio-photo"
+      },
+      {
+        "title": "初ライブのギャラ、ベースだけ300元多いのはなぜ？ | LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/band-income/ja",
+        "anchor": "band-income"
       }
     ]
   }

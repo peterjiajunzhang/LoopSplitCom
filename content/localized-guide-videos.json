@@ -174,13 +174,22 @@
       "asset": "/assets/video/guides/cable/it",
       "anchor": "cable-car"
     },
-    "zh-hans": {
-      "title": "3 个人旅行，只有 2 人坐缆车，这笔账怎么分？｜LoopSplit",
-      "language": "zh-Hans",
-      "captionLabel": "简体中文",
-      "asset": "/assets/video/guides/cable/zh-hans",
-      "anchor": "cable-car"
-    },
+    "zh-hans": [
+      {
+        "title": "3 个人旅行，只有 2 人坐缆车，这笔账怎么分？｜LoopSplit",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/cable/zh-hans",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "首场商演说好平分，贝斯手怎么多拿了 300 元？｜LoopSplit",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/band-income/zh-hans",
+        "anchor": "band-income"
+      }
+    ],
     "en": {
       "title": "Splitting a Trip When Only Two Friends Took the Cable Car | LoopSplit",
       "language": "en-US",

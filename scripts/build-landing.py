@@ -168,11 +168,14 @@ def guide_video(film, anchor):
             f'srclang="{e(film["language"])}" label="{e(film["captionLabel"])}" default></video></figure>')
 
 def localized_guide_film(page, locale):
-    film = LOCALIZED_GUIDE_VIDEOS.get(page, {}).get(locale)
-    if not film:
-        return ''
-    anchor = film['anchor']
-    return f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}'
+    films = LOCALIZED_GUIDE_VIDEOS.get(page, {}).get(locale, [])
+    if isinstance(films, dict):
+        films = [films]
+    sections = []
+    for film in films:
+        anchor = film['anchor']
+        sections.append(f'<h2 id="{e(anchor)}">{e(film["title"])}</h2>{guide_video(film, anchor)}')
+    return ''.join(sections)
 
 def ai_guide_films():
     sections = []

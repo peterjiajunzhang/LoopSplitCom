@@ -153,27 +153,54 @@
     }
   },
   "guides-index": {
-    "zh-hant": {
-      "title": "沒搭纜車，也要分車票嗎？ | LoopSplit",
-      "language": "zh-Hant",
-      "captionLabel": "繁體中文（台灣）",
-      "asset": "/assets/video/guides/cable/zh-hant",
-      "anchor": "cable-car"
-    },
-    "fr": {
-      "title": "Je n’ai pas pris le téléphérique. Je paie quand même ? | LoopSplit",
-      "language": "fr-FR",
-      "captionLabel": "Français",
-      "asset": "/assets/video/guides/cable/fr",
-      "anchor": "cable-car"
-    },
-    "it": {
-      "title": "La funivia la paga anche chi non è salito? | LoopSplit",
-      "language": "it-IT",
-      "captionLabel": "Italiano",
-      "asset": "/assets/video/guides/cable/it",
-      "anchor": "cable-car"
-    },
+    "zh-hant": [
+      {
+        "title": "沒搭纜車，也要分車票嗎？ | LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/cable/zh-hant",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "分手了，這張合照誰留著？ | LoopSplit",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/last-studio-photo/zh-hant",
+        "anchor": "last-studio-photo"
+      }
+    ],
+    "fr": [
+      {
+        "title": "Je n’ai pas pris le téléphérique. Je paie quand même ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/cable/fr",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "Après la rupture, qui garde la photo ? | LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/last-studio-photo/fr",
+        "anchor": "last-studio-photo"
+      }
+    ],
+    "it": [
+      {
+        "title": "La funivia la paga anche chi non è salito? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/cable/it",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "Dopo la rottura, chi tiene la foto? | LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/last-studio-photo/it",
+        "anchor": "last-studio-photo"
+      }
+    ],
     "zh-hans": [
       {
         "title": "3 个人旅行，只有 2 人坐缆车，这笔账怎么分？｜LoopSplit",
@@ -217,19 +244,37 @@
         "portraitLabel": "Watch the vertical version (59 seconds)"
       }
     ],
-    "es": {
-      "title": "Si yo no subí, ¿también pago el teleférico? | LoopSplit",
-      "language": "es-ES",
-      "captionLabel": "Español",
-      "asset": "/assets/video/guides/cable/es",
-      "anchor": "cable-car"
-    },
-    "ja": {
-      "title": "乗っていないロープウェイ代も払うの？ | LoopSplit",
-      "language": "ja-JP",
-      "captionLabel": "日本語",
-      "asset": "/assets/video/guides/cable/ja",
-      "anchor": "cable-car"
-    }
+    "es": [
+      {
+        "title": "Si yo no subí, ¿también pago el teleférico? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/cable/es",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "Después de romper, ¿quién se queda con la foto? | LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/last-studio-photo/es",
+        "anchor": "last-studio-photo"
+      }
+    ],
+    "ja": [
+      {
+        "title": "乗っていないロープウェイ代も払うの？ | LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/cable/ja",
+        "anchor": "cable-car"
+      },
+      {
+        "title": "別れたあと、ふたりの写真はどっちが持ってく？ | LoopSplit",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/last-studio-photo/ja",
+        "anchor": "last-studio-photo"
+      }
+    ]
   }
 }

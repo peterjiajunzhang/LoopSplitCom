@@ -37,7 +37,7 @@ The editable sharing card is `assets/social-card.svg`; the website serves its 12
 
 ## Policy publication
 
-Privacy and Terms carry a December 13, 2026 effective date, which adds the web app and AI assistant connection disclosures. To change the date, update the elements marked `effective-date` in both pages and `POLICY_LASTMOD` in `scripts/build-landing.py`, then rebuild. The November 5 Android launch refresh updated only the factual availability statements for the already-released privacy controls on both platforms. Preserve the existing data, regional defaults, deletion and access-cutover disclosures when revising these pages.
+Privacy and Terms carry a December 13, 2026 effective date, which adds the web app and AI assistant connection disclosures. To change the date, update the elements marked `effective-date` in both pages and `POLICY_LASTMOD` in `scripts/build-landing.py`, then rebuild. For a significant change, also replace the “What changed” summary below the date in both languages; the app has no in-app policy notice yet, so the policy promises one only once the app can show it. The November 5 Android launch refresh updated only the factual availability statements for the already-released privacy controls on both platforms. Preserve the existing data, regional defaults, deletion and access-cutover disclosures when revising these pages.
 
 ## Android launch update
 

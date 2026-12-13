@@ -52,6 +52,8 @@ SLUGS = ['split-rent-and-utilities', 'shared-expenses-for-couples', 'recurring-s
 HELP = ['getting-started', 'expenses', 'loops', 'balances', 'receipts', 'pro', 'account', 'search-and-calculations', 'privacy-and-diagnostics']
 MCP_GUIDE = '/support/web-and-ai/'
 DAY = '2026-11-05'
+# Effective date of /privacy/ and /terms/ (keep in step with the effective-date lines in both pages).
+POLICY_LASTMOD = '2026-12-13'
 assert len(COPY) == 7
 assert all(set(c) == set(COPY['en']) for c in COPY.values()), 'Each locale must supply its own copy.'
 assert all(len(c['pillars']) == len(c['guideCards']) == 3 and len(c['helpTopics']) == 9 for c in COPY.values())
@@ -348,6 +350,8 @@ for file in sorted(ROOT.rglob('index.html')):
     ET.SubElement(node,'{'+ns+'}loc').text = BASE + uri
     if uri == MCP_GUIDE:
         lastmod = '2026-11-22'
+    elif uri in ('/privacy/', '/terms/'):
+        lastmod = POLICY_LASTMOD
     else:
         lastmod = '2026-11-12' if uri in updated else '2026-11-11' if uri == '/guides/split-rent-and-utilities/' else DAY
     ET.SubElement(node,'{'+ns+'}lastmod').text = lastmod

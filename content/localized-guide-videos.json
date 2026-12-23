@@ -258,6 +258,13 @@
         "captionLabel": "繁體中文（台灣）",
         "asset": "/assets/video/guides/orange-cat/zh-hant",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "朋友聚餐，沒裝 App 怎麼分帳？用 LoopSplit 網頁版加入",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/dinner-invite/zh-hant",
+        "anchor": "dinner-invite"
       }
     ],
     "fr": [
@@ -302,6 +309,13 @@
         "captionLabel": "Français",
         "asset": "/assets/video/guides/orange-cat/fr",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "Partager l’addition sans télécharger l’appli ? LoopSplit sur le Web",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/dinner-invite/fr",
+        "anchor": "dinner-invite"
       }
     ],
     "it": [
@@ -346,6 +360,13 @@
         "captionLabel": "Italiano",
         "asset": "/assets/video/guides/orange-cat/it",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "Come dividere il conto senza scaricare l’app | LoopSplit sul web",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/dinner-invite/it",
+        "anchor": "dinner-invite"
       }
     ],
     "zh-hans": [
@@ -392,6 +413,13 @@
         "captionLabel": "简体中文",
         "asset": "/assets/video/guides/orange-cat/zh-hans",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "没装 App，朋友聚餐怎么分账？用 LoopSplit 网页版加入",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/dinner-invite/zh-hans",
+        "anchor": "dinner-invite"
       }
     ],
     "en": [
@@ -438,6 +466,13 @@
         "captionLabel": "English (US)",
         "asset": "/assets/video/guides/orange-cat/en",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "How to split a dinner bill without downloading the app | LoopSplit on the web",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/dinner-invite/en",
+        "anchor": "dinner-invite"
       }
     ],
     "es": [
@@ -482,6 +517,13 @@
         "captionLabel": "Español",
         "asset": "/assets/video/guides/orange-cat/es",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "¿Cómo dividir la cuenta sin descargar la app? Únete a LoopSplit desde la web",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/dinner-invite/es",
+        "anchor": "dinner-invite"
       }
     ],
     "ja": [
@@ -526,6 +568,13 @@
         "captionLabel": "日本語",
         "asset": "/assets/video/guides/orange-cat/ja",
         "anchor": "orange-cat"
+      },
+      {
+        "title": "アプリを入れずに割り勘できる？LoopSplitにウェブで参加する方法",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/dinner-invite/ja",
+        "anchor": "dinner-invite"
       }
     ]
   }

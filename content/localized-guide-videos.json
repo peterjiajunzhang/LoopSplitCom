@@ -251,6 +251,13 @@
         "captionLabel": "繁體中文（台灣）",
         "asset": "/assets/video/guides/two-wishes/zh-hant",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "忘了店名，只記得門口的橘貓？用 LoopSplit 搜尋備註找回那家麵店",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/orange-cat/zh-hant",
+        "anchor": "orange-cat"
       }
     ],
     "fr": [
@@ -288,6 +295,13 @@
         "captionLabel": "Français",
         "asset": "/assets/video/guides/two-wishes/fr",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "Le nom du resto vous échappe ? Cherchez « chat roux » dans vos notes LoopSplit",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/orange-cat/fr",
+        "anchor": "orange-cat"
       }
     ],
     "it": [
@@ -325,6 +339,13 @@
         "captionLabel": "Italiano",
         "asset": "/assets/video/guides/two-wishes/it",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "Non ricordi il nome del locale? Cerca “gatto rosso” nelle note di LoopSplit",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/orange-cat/it",
+        "anchor": "orange-cat"
       }
     ],
     "zh-hans": [
@@ -364,6 +385,13 @@
         "captionLabel": "简体中文",
         "asset": "/assets/video/guides/two-wishes/zh-hans",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "忘了店名，只记得门口的橘猫？用 LoopSplit 搜备注找回来",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/orange-cat/zh-hans",
+        "anchor": "orange-cat"
       }
     ],
     "en": [
@@ -403,6 +431,13 @@
         "captionLabel": "English (US)",
         "asset": "/assets/video/guides/two-wishes/en",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "Forgot the noodle spot? Search your LoopSplit notes for “orange cat”",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/orange-cat/en",
+        "anchor": "orange-cat"
       }
     ],
     "es": [
@@ -440,6 +475,13 @@
         "captionLabel": "Español",
         "asset": "/assets/video/guides/two-wishes/es",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "¿Solo recuerdas al gato naranja? Busca el restaurante en tus notas de LoopSplit",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/orange-cat/es",
+        "anchor": "orange-cat"
       }
     ],
     "ja": [
@@ -477,6 +519,13 @@
         "captionLabel": "日本語",
         "asset": "/assets/video/guides/two-wishes/ja",
         "anchor": "two-wishes"
+      },
+      {
+        "title": "店の名前を忘れたら？LoopSplitの支出メモで「茶トラ」を検索",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/orange-cat/ja",
+        "anchor": "orange-cat"
       }
     ]
   }

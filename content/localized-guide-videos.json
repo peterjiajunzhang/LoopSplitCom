@@ -265,6 +265,13 @@
         "captionLabel": "繁體中文（台灣）",
         "asset": "/assets/video/guides/dinner-invite/zh-hant",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "只傳一張刷卡明細，ChatGPT 怎麼抓到兩筆錯帳？｜LoopSplit 情侶分帳",
+        "language": "zh-Hant",
+        "captionLabel": "繁體中文（台灣）",
+        "asset": "/assets/video/guides/chatgpt-reconcile/zh-hant",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "fr": [
@@ -316,6 +323,13 @@
         "captionLabel": "Français",
         "asset": "/assets/video/guides/dinner-invite/fr",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "Les courses comptées deux fois ? ChatGPT vérifie nos comptes sur LoopSplit avec une capture",
+        "language": "fr-FR",
+        "captionLabel": "Français",
+        "asset": "/assets/video/guides/chatgpt-reconcile/fr",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "it": [
@@ -367,6 +381,13 @@
         "captionLabel": "Italiano",
         "asset": "/assets/video/guides/dinner-invite/it",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "La spesa segnata due volte? ChatGPT controlla i conti su LoopSplit con un solo screenshot",
+        "language": "it-IT",
+        "captionLabel": "Italiano",
+        "asset": "/assets/video/guides/chatgpt-reconcile/it",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "zh-hans": [
@@ -420,6 +441,13 @@
         "captionLabel": "简体中文",
         "asset": "/assets/video/guides/dinner-invite/zh-hans",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "只发一张流水，ChatGPT 怎么查出两笔错账？｜LoopSplit 情侣分账",
+        "language": "zh-Hans",
+        "captionLabel": "简体中文",
+        "asset": "/assets/video/guides/chatgpt-reconcile/zh-hans",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "en": [
@@ -473,6 +501,13 @@
         "captionLabel": "English (US)",
         "asset": "/assets/video/guides/dinner-invite/en",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "One Screenshot, Two Mistakes. Can ChatGPT Spot Both in LoopSplit?",
+        "language": "en-US",
+        "captionLabel": "English (US)",
+        "asset": "/assets/video/guides/chatgpt-reconcile/en",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "es": [
@@ -524,6 +559,13 @@
         "captionLabel": "Español",
         "asset": "/assets/video/guides/dinner-invite/es",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "¿Una compra apuntada dos veces? ChatGPT revisa las cuentas de LoopSplit con una captura",
+        "language": "es-ES",
+        "captionLabel": "Español",
+        "asset": "/assets/video/guides/chatgpt-reconcile/es",
+        "anchor": "chatgpt-reconcile"
       }
     ],
     "ja": [
@@ -575,6 +617,13 @@
         "captionLabel": "日本語",
         "asset": "/assets/video/guides/dinner-invite/ja",
         "anchor": "dinner-invite"
+      },
+      {
+        "title": "スーパーは1回、記録は2回？明細のスクショ1枚でChatGPTがLoopSplitをチェック",
+        "language": "ja-JP",
+        "captionLabel": "日本語",
+        "asset": "/assets/video/guides/chatgpt-reconcile/ja",
+        "anchor": "chatgpt-reconcile"
       }
     ]
   }
